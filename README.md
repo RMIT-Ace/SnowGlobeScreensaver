@@ -1,4 +1,7 @@
 # SnowGlobeScreensaver
+
+![](docs/res/snowfalling.gif)
+
 Snow Falling screensaver for macOS.
 
 The Xcode project lives in `SnowGlobe/SnowGlobe.xcodeproj` and contains two targets:
